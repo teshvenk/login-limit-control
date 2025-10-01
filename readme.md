@@ -1,5 +1,5 @@
-=== Login Limit Control ===
-Contributors: Venkatesh R
+** Login Limit Control**
+**Contributors: Venkatesh R**
 Tags: login, user control, admin, limit, reset
 Requires at least: 5.0
 Tested up to: 6.6
@@ -9,7 +9,7 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Control and limit user logins from the WordPress admin panel on a per-user basis. Includes reset button.
 
-== Description ==
+**Description**
 This plugin allows administrators to set a maximum number of logins for each user.  
 Once the limit is reached, the user cannot log in anymore until the admin resets the login count or increases the limit.
 
