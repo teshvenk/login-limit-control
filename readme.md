@@ -1,5 +1,5 @@
 === Login Limit Control ===
-Contributors: yourname
+Contributors: Venkatesh R
 Tags: login, user control, admin, limit, reset
 Requires at least: 5.0
 Tested up to: 6.6
